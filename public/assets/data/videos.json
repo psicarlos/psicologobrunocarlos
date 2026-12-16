@@ -1,6 +1,14 @@
 {
   "videos": [
     {
+      "id": "We8jla32ayg",
+      "videoId": "We8jla32ayg",
+      "title": "Ficou alguma dúvida ?",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/We8jla32ayg/hqdefault.jpg",
+      "publishedAt": "2026-12-16T11:00:11Z"
+    },
+    {
       "id": "5h_tVD-BFPU",
       "videoId": "5h_tVD-BFPU",
       "title": "Ele acredita na mentira dele!",
@@ -23,15 +31,7 @@
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/LMlAHYoAC2I/hqdefault.jpg",
       "publishedAt": "2026-12-11T11:00:01Z"
-    },
-    {
-      "id": "Zs-sZUtX3r8",
-      "videoId": "Zs-sZUtX3r8",
-      "title": "Quando sua raiva foi capaz de resolver alguma coisa ?!",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/Zs-sZUtX3r8/hqdefault.jpg",
-      "publishedAt": "2026-12-10T11:00:07Z"
     }
   ],
-  "lastUpdated": "2026-12-15T21:57:32.905Z"
+  "lastUpdated": "2026-12-16T13:38:35.167Z"
 }
