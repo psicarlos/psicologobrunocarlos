@@ -1,6 +1,14 @@
 {
   "videos": [
     {
+      "id": "f7Ru0MkJj_0",
+      "videoId": "f7Ru0MkJj_0",
+      "title": "Me segue aiiii!",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/f7Ru0MkJj_0/hqdefault.jpg",
+      "publishedAt": "2026-12-17T11:00:16Z"
+    },
+    {
       "id": "We8jla32ayg",
       "videoId": "We8jla32ayg",
       "title": "Ficou alguma dúvida ?",
@@ -23,15 +31,7 @@
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/X7_FOPyOobg/hqdefault.jpg",
       "publishedAt": "2026-12-14T11:00:18Z"
-    },
-    {
-      "id": "LMlAHYoAC2I",
-      "videoId": "LMlAHYoAC2I",
-      "title": "Isso é tudo pessoal!",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/LMlAHYoAC2I/hqdefault.jpg",
-      "publishedAt": "2026-12-11T11:00:01Z"
     }
   ],
-  "lastUpdated": "2026-12-17T08:42:04.702Z"
+  "lastUpdated": "2026-12-18T08:36:03.091Z"
 }
