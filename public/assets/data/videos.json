@@ -1,6 +1,14 @@
 {
   "videos": [
     {
+      "id": "ogxU_LzG46Y",
+      "videoId": "ogxU_LzG46Y",
+      "title": "Lidar com as diferenças é a parte que torna o relacionamento algo complexo.",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/ogxU_LzG46Y/hqdefault.jpg",
+      "publishedAt": "2026-12-18T11:00:08Z"
+    },
+    {
       "id": "f7Ru0MkJj_0",
       "videoId": "f7Ru0MkJj_0",
       "title": "Me segue aiiii!",
@@ -23,15 +31,7 @@
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/5h_tVD-BFPU/hqdefault.jpg",
       "publishedAt": "2026-12-15T11:00:01Z"
-    },
-    {
-      "id": "X7_FOPyOobg",
-      "videoId": "X7_FOPyOobg",
-      "title": "Saudades…",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/X7_FOPyOobg/hqdefault.jpg",
-      "publishedAt": "2026-12-14T11:00:18Z"
     }
   ],
-  "lastUpdated": "2026-12-18T08:36:03.091Z"
+  "lastUpdated": "2026-12-19T08:17:41.409Z"
 }
