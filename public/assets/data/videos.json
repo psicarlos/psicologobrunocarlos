@@ -1,6 +1,14 @@
 {
   "videos": [
     {
+      "id": "xs26LqJgGPM",
+      "videoId": "xs26LqJgGPM",
+      "title": "Bora tomar um café com seu psicólogo?Ótimo sábado pra vocês !!",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/xs26LqJgGPM/hqdefault.jpg",
+      "publishedAt": "2026-12-19T11:00:11Z"
+    },
+    {
       "id": "ogxU_LzG46Y",
       "videoId": "ogxU_LzG46Y",
       "title": "Lidar com as diferenças é a parte que torna o relacionamento algo complexo.",
@@ -23,15 +31,7 @@
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/We8jla32ayg/hqdefault.jpg",
       "publishedAt": "2026-12-16T11:00:11Z"
-    },
-    {
-      "id": "5h_tVD-BFPU",
-      "videoId": "5h_tVD-BFPU",
-      "title": "Ele acredita na mentira dele!",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/5h_tVD-BFPU/hqdefault.jpg",
-      "publishedAt": "2026-12-15T11:00:01Z"
     }
   ],
-  "lastUpdated": "2026-12-19T08:17:41.409Z"
+  "lastUpdated": "2026-12-20T08:33:14.446Z"
 }
