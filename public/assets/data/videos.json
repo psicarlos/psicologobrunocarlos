@@ -1,6 +1,14 @@
 {
   "videos": [
     {
+      "id": "lnoFcOStSVI",
+      "videoId": "lnoFcOStSVI",
+      "title": "Porque você acha que isso acontece ?",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/lnoFcOStSVI/hqdefault.jpg",
+      "publishedAt": "2026-12-21T11:00:18Z"
+    },
+    {
       "id": "8IS4-Op-O0U",
       "videoId": "8IS4-Op-O0U",
       "title": "Você fala 10 idiomas, mas em quantos você  escuta ?",
@@ -23,15 +31,7 @@
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/ogxU_LzG46Y/hqdefault.jpg",
       "publishedAt": "2026-12-18T11:00:08Z"
-    },
-    {
-      "id": "f7Ru0MkJj_0",
-      "videoId": "f7Ru0MkJj_0",
-      "title": "Me segue aiiii!",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/f7Ru0MkJj_0/hqdefault.jpg",
-      "publishedAt": "2026-12-17T11:00:16Z"
     }
   ],
-  "lastUpdated": "2026-12-21T09:22:37.751Z"
+  "lastUpdated": "2026-12-22T09:20:10.622Z"
 }
