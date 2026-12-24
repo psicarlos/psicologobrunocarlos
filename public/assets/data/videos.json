@@ -1,6 +1,14 @@
 {
   "videos": [
     {
+      "id": "1u1suZkUQZE",
+      "videoId": "1u1suZkUQZE",
+      "title": "É importante pra você enquanto paciente que eu me posicione sobre isso ?",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/1u1suZkUQZE/hqdefault.jpg",
+      "publishedAt": "2026-12-23T11:00:16Z"
+    },
+    {
       "id": "kHCllfJdfxE",
       "videoId": "kHCllfJdfxE",
       "title": "O marido finalmente resolveu mudar",
@@ -23,15 +31,7 @@
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/8IS4-Op-O0U/hqdefault.jpg",
       "publishedAt": "2026-12-20T11:00:40Z"
-    },
-    {
-      "id": "xs26LqJgGPM",
-      "videoId": "xs26LqJgGPM",
-      "title": "Bora tomar um café com seu psicólogo?Ótimo sábado pra vocês !!",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/xs26LqJgGPM/hqdefault.jpg",
-      "publishedAt": "2026-12-19T11:00:11Z"
     }
   ],
-  "lastUpdated": "2026-12-23T08:57:46.868Z"
+  "lastUpdated": "2026-12-24T09:07:20.398Z"
 }
