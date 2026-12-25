@@ -1,6 +1,14 @@
 {
   "videos": [
     {
+      "id": "_Fso1Zv0CRA",
+      "videoId": "_Fso1Zv0CRA",
+      "title": "Casamento que dura 11 meses…",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/_Fso1Zv0CRA/hqdefault.jpg",
+      "publishedAt": "2026-12-24T11:00:18Z"
+    },
+    {
       "id": "1u1suZkUQZE",
       "videoId": "1u1suZkUQZE",
       "title": "É importante pra você enquanto paciente que eu me posicione sobre isso ?",
@@ -23,15 +31,7 @@
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/lnoFcOStSVI/hqdefault.jpg",
       "publishedAt": "2026-12-21T11:00:18Z"
-    },
-    {
-      "id": "8IS4-Op-O0U",
-      "videoId": "8IS4-Op-O0U",
-      "title": "Você fala 10 idiomas, mas em quantos você  escuta ?",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/8IS4-Op-O0U/hqdefault.jpg",
-      "publishedAt": "2026-12-20T11:00:40Z"
     }
   ],
-  "lastUpdated": "2026-12-24T09:07:20.398Z"
+  "lastUpdated": "2026-12-25T09:18:40.055Z"
 }
