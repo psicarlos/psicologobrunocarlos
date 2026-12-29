@@ -1,6 +1,14 @@
 {
   "videos": [
     {
+      "id": "vtC1x4VQxFI",
+      "videoId": "vtC1x4VQxFI",
+      "title": "Existem três lados: o seu, o dele e o certo.",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/vtC1x4VQxFI/hqdefault.jpg",
+      "publishedAt": "2026-12-28T11:00:19Z"
+    },
+    {
       "id": "IylADTTpjRY",
       "videoId": "IylADTTpjRY",
       "title": "Desisti de fazer terapia!",
@@ -23,15 +31,7 @@
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/_Fso1Zv0CRA/hqdefault.jpg",
       "publishedAt": "2026-12-24T11:00:18Z"
-    },
-    {
-      "id": "1u1suZkUQZE",
-      "videoId": "1u1suZkUQZE",
-      "title": "É importante pra você enquanto paciente que eu me posicione sobre isso ?",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/1u1suZkUQZE/hqdefault.jpg",
-      "publishedAt": "2026-12-23T11:00:16Z"
     }
   ],
-  "lastUpdated": "2026-12-28T10:05:56.897Z"
+  "lastUpdated": "2026-12-29T09:50:45.590Z"
 }
