@@ -1,6 +1,14 @@
 {
   "videos": [
     {
+      "id": "nZg1SW7TFiU",
+      "videoId": "nZg1SW7TFiU",
+      "title": "Alinhar as expectativas nunca é demais …",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/nZg1SW7TFiU/hqdefault.jpg",
+      "publishedAt": "2026-12-30T11:00:19Z"
+    },
+    {
       "id": "FdqdoTAsvMA",
       "videoId": "FdqdoTAsvMA",
       "title": "Cê tem uma recepção dessa ? Cê tem ?",
@@ -23,15 +31,7 @@
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/IylADTTpjRY/hqdefault.jpg",
       "publishedAt": "2026-12-26T11:00:26Z"
-    },
-    {
-      "id": "a24590EvxkQ",
-      "videoId": "a24590EvxkQ",
-      "title": "Feliz Natal pra você!!",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/a24590EvxkQ/hqdefault.jpg",
-      "publishedAt": "2026-12-25T11:00:20Z"
     }
   ],
-  "lastUpdated": "2026-12-30T09:41:11.873Z"
+  "lastUpdated": "2026-12-31T09:42:17.024Z"
 }
