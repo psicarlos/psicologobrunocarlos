@@ -1,6 +1,14 @@
 {
   "videos": [
     {
+      "id": "kxHmOaE43Og",
+      "videoId": "kxHmOaE43Og",
+      "title": "Ano novo, pensamentos antigos …",
+      "description": "",
+      "thumbnail": "https://i.ytimg.com/vi/kxHmOaE43Og/hqdefault.jpg",
+      "publishedAt": "2027-01-01T11:00:00Z"
+    },
+    {
       "id": "bH8HUbWkYsY",
       "videoId": "bH8HUbWkYsY",
       "title": "O que eu sei sobre você antes de te conhecer…",
@@ -23,15 +31,7 @@
       "description": "",
       "thumbnail": "https://i.ytimg.com/vi/FdqdoTAsvMA/hqdefault.jpg",
       "publishedAt": "2026-12-29T11:00:25Z"
-    },
-    {
-      "id": "vtC1x4VQxFI",
-      "videoId": "vtC1x4VQxFI",
-      "title": "Existem três lados: o seu, o dele e o certo.",
-      "description": "",
-      "thumbnail": "https://i.ytimg.com/vi/vtC1x4VQxFI/hqdefault.jpg",
-      "publishedAt": "2026-12-28T11:00:19Z"
     }
   ],
-  "lastUpdated": "2027-01-01T09:59:59.561Z"
+  "lastUpdated": "2027-01-02T09:27:28.782Z"
 }
